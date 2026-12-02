@@ -1,7 +1,7 @@
 """Pull metrics for all sent posts (TikTok + X) since a date and write stats.csv. usage: stats.py SINCE_ISO OUT.csv"""
 import json, subprocess, sys, csv
 since, out = sys.argv[1:3]
-q = ('query{posts(first:100,input:{organizationId:"6afac0182fbcba384e4540d0",filter:{channelIds:["6afac1e7ece6dfde5fe16b6a","6b03121f8541f09ecb65a5cc"],status:[sent]}})'
+q = ('query{posts(first:100,input:{organizationId:"6afac0182fbcba384e4540d0",filter:{channelIds:["6b0fef4b8541f09ecb1a5398"],status:[sent]}})'
      '{edges{node{sentAt channelService text externalLink metricsUpdatedAt assets{... on VideoAsset{source}} metrics{name value}}}}}')
 r = subprocess.run(["curl", "-sS", "https://api.buffer.com", "-H", "Authorization: Bearer proxy-injected", "-H", "Content-Type: application/json",
                     "-d", json.dumps({"query": q})], capture_output=True, text=True).stdout
