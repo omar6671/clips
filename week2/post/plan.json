@@ -1,0 +1,67 @@
+[
+{
+"due": "2026-12-02T19:00",
+"path": "week1/pod_p6.mp4",
+"tt": "p6_tt.txt"
+},
+{
+"due": "2026-12-03T16:00",
+"path": "week1/vo_n1g.mp4",
+"tt": "n1_tt.txt"
+},
+{
+"due": "2026-12-03T21:00",
+"path": "week1/vo_n3.mp4",
+"tt": "n3_tt.txt"
+},
+{
+"due": "2026-12-04T16:00",
+"path": "week1/pod_p7.mp4",
+"tt": "p7_tt.txt"
+},
+{
+"due": "2026-12-04T21:00",
+"path": "week1/vo_v12.mp4",
+"tt": "v12_tt.txt"
+},
+{
+"due": "2026-12-05T16:00",
+"path": "week1/vo_n6.mp4",
+"tt": "n6_tt.txt"
+},
+{
+"due": "2026-12-05T21:00",
+"path": "week1/pod_p3.mp4",
+"tt": "p3_tt.txt"
+},
+{
+"due": "2026-12-06T16:00",
+"path": "week1/vo_v04.mp4",
+"tt": "v04_tt.txt"
+},
+{
+"due": "2026-12-06T21:00",
+"path": "week1/pod_p5.mp4",
+"tt": "p5_tt.txt"
+},
+{
+"due": "2026-12-07T16:00",
+"path": "week1/vo_n5.mp4",
+"tt": "n5_tt.txt"
+},
+{
+"due": "2026-12-07T21:00",
+"path": "week1/vo_v06.mp4",
+"tt": "v06_tt.txt"
+},
+{
+"due": "2026-12-08T16:00",
+"path": "week1/vo_v11.mp4",
+"tt": "v11_tt.txt"
+},
+{
+"due": "2026-12-08T21:00",
+"path": "week1/vo_n4.mp4",
+"tt": "n4_tt.txt"
+}
+]

@@ -7,7 +7,7 @@ import json, os, subprocess, sys, datetime
 
 BRANCH = "claude/affectionate-hawking-iom3sr"
 RAW = f"https://raw.githubusercontent.com/omar6671/clips/{BRANCH}/"
-CH = {"tt": ("6afac1e7ece6dfde5fe16b6a", "tiktok"), "x": ("6b03121f8541f09ecb65a5cc", "twitter"), "ig": ("6b05df788541f09ecb8f0853", "instagram")}
+CH = {"tt": ("6b0fef4b8541f09ecb1a5398", "tiktok"), "ig": ("6b05df788541f09ecb8f0853", "instagram")}   # mo.gamer67 + success.mindset61. NEVER success.mindset266
 LIMIT = 10
 plan_p = sys.argv[1]; dry = "--dry" in sys.argv
 base = os.path.dirname(os.path.abspath(plan_p))
@@ -46,6 +46,6 @@ for it in sorted(plan, key=lambda x: x["due"]):
         if ok:
             state[key] = True; count[k] += 1
             open(os.path.join(base, "log.txt"), "a").write(f'{it["due"]}Z {it["path"]} {svc} scheduled (topup)\n')
-    if all(count[k] >= LIMIT for k in ("tt", "x")): break
+    if all(count[k] >= LIMIT for k in ("tt",)): break
 json.dump(state, open(state_p, "w"), indent=0)
 print("queue:", count)
