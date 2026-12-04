@@ -10,3 +10,5 @@
 2026-12-06T21:00Z week1/pod_p5.mp4 tiktok scheduled (topup)
 2026-12-07T16:00Z week1/vo_n5.mp4 tiktok scheduled (topup)
 2026-12-07T21:00Z week1/vo_v06.mp4 tiktok scheduled (topup)
+2026-12-08T16:00Z week1/vo_v11.mp4 tiktok scheduled (topup)
+2026-12-08T21:00Z week1/vo_n4.mp4 tiktok scheduled (topup)
