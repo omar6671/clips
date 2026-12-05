@@ -62,6 +62,7 @@ Read this whole file before doing anything.
 - Each video goes to TikTok and Instagram at the same time, with a different engaging Khaliji caption each time.
 - Channels now (2026-12-02): TikTok **mo.gamer67** `6b0fef4b8541f09ecb1a5398` (old TikTok islam4udaily6 was suspended ~Nov 26) + Instagram success.mindset61 `6b05df788541f09ecb8f0853`. X is disconnected.
 - **NEVER post on TikTok success.mindset266 (`6b0fee118541f09ecb1a43b4`) — it belongs to a different campaign.**
+- Gulf targeting: every TikTok caption in Khaliji + Gulf hashtags `#السعودية #الخليج #اكسبلور_السعودية #fypksa #الرياض`; post at Saudi prime time 19:00–22:00 KSA (16:00 and 19:00 Morocco/UTC).
 - Ban-safety: max 2–3 posts/day on a new account, never the same video twice, no real-world politics/war topics, no copied hooks/scripts.
 - **Campaign (official) content:** tag `@callofdutyarabic` on TikTok, `@CallofDutyARA` on X, then hashtags with **#ad always first**: TikTok `#ad #كود #mw4 #callofduty #اكسبلور` (+ topic tag e.g. #اوسمز #تي_ام_فيصل #DMZ #وارزون), X `#ad #كود #MW4` (+ topic tag). Always, on every campaign post.
 - **Schedule:** 4 posts/day at 13:00, 16:00, 19:00, 22:00 Morocco, alternating days: (campaign, campaign, warm-up, campaign) then (campaign, warm-up, campaign, warm-up).
