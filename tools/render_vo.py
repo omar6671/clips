@@ -73,6 +73,9 @@ n = len(shots)
 if os.environ.get("HOOKSTYLE") == "gold":
     from hookgold import render as render_gold
     hw, hh = render_gold(hook, K + ".hook.png")
+elif os.environ.get("HOOKSTYLE"):
+    from hookstyles import render as render_style
+    hw, hh = render_style(re.sub(r"\s+(?=[\U0001F000-\U0001FAFF☀-➿])", "", hook), K + ".hook.png", os.environ["HOOKSTYLE"], size=60, max_w=880)
 else:
     hw, hh = render_hook(re.sub(r"\s+(?=[\U0001F000-\U0001FAFF☀-➿])", "", hook), K + ".hook.png", size=58, max_w=900, single=True, gap=-28)
 fc.append("".join(lab) + f"concat=n={n}:v=1:a=0[vid]")

@@ -80,11 +80,16 @@ for c in json.load(open(cpath, encoding="utf-8")):
 
     fg, bg = COL[c.get("color", "bw")]
     nohook = c.get("hookstyle") == "none"
-    gold = c.get("hookstyle") in ("gold", "box")
+    hs = c.get("hookstyle", "")
+    gold = hs in ("gold", "box") or hs.startswith("s:")
     if nohook:   # no on-screen text at all (X style)
         from PIL import Image; Image.new("RGBA", (W, 2), (0, 0, 0, 0)).save(base + ".hook.png"); hh = 2; hook_y = HALF
     elif c.get("hookstyle") == "box":   # white box hook centred on the seam for the whole clip (top-30 style)
         hw, hh = render_hook(re.sub(EMO, "", c["hook"]), base + ".hook.png", size=c.get("hooksize", 58), max_w=c.get("hookmaxw", 900), single=True, fg=fg, bg=bg, gap=c.get("hookgap", -6))
+        hook_y = HALF - hh // 2
+    elif hs.startswith("s:"):   # hookstyles look (yb, red, outline, news, sticker ...) on the seam, whole clip
+        from hookstyles import render as render_style
+        hw, hh = render_style(re.sub(EMO, "", c["hook"]), base + ".hook.png", hs[2:], size=c.get("hooksize", 56), max_w=c.get("hookmaxw", 880))
         hook_y = HALF - hh // 2
     elif gold:   # gold quoted hook centred on the seam for the whole clip, captions just below it
         hw, hh = render_gold(c["hook"], base + ".hook.png")
@@ -111,7 +116,7 @@ for c in json.load(open(cpath, encoding="utf-8")):
     if c.get("caps"):
         if gold:
             cy = hook_y + hh + 55
-            write_ass(c["caps"], 0, base + ".ass", cy, cy, size=68)
+            write_ass(c["caps"], 0, base + ".ass", cy, cy, size=c.get("capsize", 68))
         else:
             write_ass(c["caps"], HOOK_SECS, base + ".ass", HALF + 95, HALF)
         fc += f";[v1]subtitles={base}.ass:fontsdir=/usr/share/fonts/truetype/vazirmatn,format=yuv420p[v]"
