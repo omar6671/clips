@@ -51,8 +51,12 @@ for c in json.load(open(cpath, encoding="utf-8")):
     base = os.path.join(outdir, f"clip{c['id']}")
     fg, bg = COL[c.get("color", "bw")]
     style = c.get("style", "split")
-    gold = c.get("hookstyle") in ("gold", "box")   # both stay on the seam for the whole clip
-    if c.get("hookstyle") == "box":
+    hs = c.get("hookstyle", "")
+    gold = hs in ("gold", "box") or hs.startswith("s:")   # these stay on the seam for the whole clip
+    if hs.startswith("s:"):
+        from hookstyles import render as render_style
+        hw, hh = render_style(re.sub(EMO, "", c["hook"]), base + ".hook.png", hs[2:], size=c.get("hooksize", 60), max_w=c.get("hookmaxw", 900))
+    elif hs == "box":
         hw, hh = render_hook(re.sub(EMO, "", c["hook"]), base + ".hook.png", size=58, max_w=900, single=True, fg=fg, bg=bg)
     elif gold:
         hw, hh = render_gold(c["hook"], base + ".hook.png")
