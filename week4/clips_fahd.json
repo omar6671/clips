@@ -4,14 +4,15 @@
   "start": 2188.0,
   "end": 2234.0,
   "style": "split",
-  "hookstyle": "s:sticker",
+  "hookstyle": "box",
   "hook": "فهد سال ميت ضحك|على هالمضاربة في قصة MW4 😂🔥",
   "game": [
    440,
    30,
    1050,
    933
-  ]
+  ],
+  "color": "bw"
  },
  {
   "id": "f2",

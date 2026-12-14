@@ -1,3 +1,11 @@
 [
- {"id":"c1","start":1202.4,"end":1233.5,"style":"wide","hookstyle":"s:wb","hook":"MW4 على البيسي توصل|780 فريم بالثانية 😳🔥"}
+ {
+  "id": "c1",
+  "start": 1202.4,
+  "end": 1233.5,
+  "style": "wide",
+  "hookstyle": "box",
+  "hook": "MW4 على البيسي توصل|780 فريم بالثانية 😳🔥",
+  "color": "bw"
+ }
 ]
