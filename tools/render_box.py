@@ -62,7 +62,7 @@ for c in json.load(open(cpath, encoding="utf-8")):
         hw, hh = render_gold(c["hook"], base + ".hook.png")
     else:
         hw, hh = render_hook(re.sub(EMO, "", c["hook"]), base + ".hook.png", size=60, max_w=900, single=True, fg=fg, bg=bg)
-    cx, cy, cw, ch = L["cam"]
+    cx, cy, cw, ch = c.get("cam", L["cam"])
     gx, gy, gw, gh = c.get("game", L["game"])
     if style == "split":
         hook_y = HALF - hh // 2 if gold else HALF + 20 - hh // 2
