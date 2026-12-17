@@ -98,3 +98,8 @@ Read this whole file before doing anything.
 - Week 3 (Dec 10–13): 3 posts/day (2 voiceovers + 1 podcast) at 13:00/16:00/19:00 UTC on mo.gamer67. Owner asked for **different hook looks** each clip: `tools/hookstyles.py` (yb, wb, outline, youtline, gold) — `HOOKSTYLE=<style>` for render_vo.py, `"hookstyle": "s:<style>"` for render_ep.py. No Saudi/Khaliji-themed hooks (owner rejected). Avoid trailer shots with North Korean leader portraits/flags. Kaydra stream has dark death-fades: pick gameplay with the brightness scan (`work/w3/scan_*.json`, `kfix.py`, `build_game.py`).
 
 - **Hook colours (owner, 2026-12-14): ONLY white, black, yellow** (text and box). Allowed: black on white box, white on black box, yellow on black, or plain white/yellow text with outline (no box). NEVER red, never tilted/rotated boxes (no `sticker`, `red`, `news`). On a black background never add a dark/grey box — use black text on a white box, or plain white text with no box.
+
+## TWO HARD RULES (owner, 2026-12-17)
+1. **Post ONLY on TikTok mo.gamer67 (`6b0fef4b8541f09ecb1a5398`).** No Instagram (success.mindset61 stopped), no other account.
+2. **Use ONLY the normal Buffer** (the connector named just "Buffer" / api.buffer.com with the proxy key, org `6afac0182fbcba384e4540d0`).
+   NEVER use the "Buffer tatakaaay06" or "Buffer mod" connectors (`mcp__Buffer_tatakaaay06__*`, `mcp__Buffer_mod__*`).

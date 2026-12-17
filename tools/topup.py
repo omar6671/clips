@@ -7,7 +7,7 @@ import json, os, subprocess, sys, datetime
 
 BRANCH = "claude/affectionate-hawking-iom3sr"
 RAW = f"https://raw.githubusercontent.com/omar6671/clips/{BRANCH}/"
-CH = {"tt": ("6b0fef4b8541f09ecb1a5398", "tiktok"), "ig": ("6b05df788541f09ecb8f0853", "instagram")}   # mo.gamer67 + success.mindset61. NEVER success.mindset266
+CH = {"tt": ("6b0fef4b8541f09ecb1a5398", "tiktok")}   # TikTok mo.gamer67 ONLY (owner 2026-12-17: no Instagram). NEVER success.mindset266
 LIMIT = 10
 plan_p = sys.argv[1]; dry = "--dry" in sys.argv
 base = os.path.dirname(os.path.abspath(plan_p))
