@@ -103,3 +103,7 @@ Read this whole file before doing anything.
 1. **Post ONLY on TikTok mo.gamer67 (`6b0fef4b8541f09ecb1a5398`).** No Instagram (success.mindset61 stopped), no other account.
 2. **Use ONLY the normal Buffer** (the connector named just "Buffer" / api.buffer.com with the proxy key, org `6afac0182fbcba384e4540d0`).
    NEVER use the "Buffer tatakaaay06" or "Buffer mod" connectors (`mcp__Buffer_tatakaaay06__*`, `mcp__Buffer_mod__*`).
+
+## Week 5 (from 2026-12-19): 5 TikTok posts/day
+- Times 10:00, 12:30, 15:00, 17:00, 19:00 UTC (Morocco). Daily mix: 1 voiceover, 1 podcast (EP1/EP2), 1 Cambotar, 2 Fahd Sal gameplay.
+- Plan `week5/post/plan.json` (Dec 19–22). Routine runs topup at 10:37 and 19:37 (queue limit 10 = 2 days).
