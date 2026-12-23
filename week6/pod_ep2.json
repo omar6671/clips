@@ -798,7 +798,7 @@
     "ولا كنت سريع مرة؟"
    ]
   ],
-  "game": 340.0,
+  "game": 0.0,
   "hookstyle": "box",
   "color": "bw",
   "gtop": 40,
@@ -994,7 +994,7 @@
     "ترجع للقطار هذا"
    ]
   ],
-  "game": 960.0,
+  "game": 30.0,
   "hookstyle": "s:youtline",
   "gtop": 40,
   "gbot": 880,

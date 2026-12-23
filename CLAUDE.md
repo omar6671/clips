@@ -107,3 +107,10 @@ Read this whole file before doing anything.
 ## Week 5 (from 2026-12-19): 5 TikTok posts/day
 - Times 10:00, 12:30, 15:00, 17:00, 19:00 UTC (Morocco). Daily mix: 1 voiceover, 1 podcast (EP1/EP2), 1 Cambotar, 2 Fahd Sal gameplay.
 - Plan `week5/post/plan.json` (Dec 19–22). Routine runs topup at 10:37 and 19:37 (queue limit 10 = 2 days).
+
+## Week 6 (from 2026-12-23): 6 TikTok posts/day, NO regular voiceovers (owner, 2026-12-22)
+- Stop the ElevenLabs voiceover videos. Content = Fahd Sal gameplay + Cambotar PC settings (~40% based on the owner's example clips, ~60% new/bold; strong hooks) + No Scope podcast EP1/EP2/EP3.
+- 6 posts/day for 7 days at 09:00, 11:00, 13:00, 15:00, 17:00, 19:00 UTC (daily: 3 Fahd, 1 Cambotar, 2 podcast). Plan `week6/post/plan.json` (Dec 23 13:00 → Dec 30 11:00).
+- Queue limit 10: no daily routine any more — set a ONE-SHOT reminder (send_later) before the queue runs out, then run topup again.
+- Fahd Sal speaks English; the story scenes carry burned-in Arabic subtitles with speaker labels — captions are rewritten from those (yellow labels `<y>…</y>` in render6). Avoid scenes with North Korean leader portraits/flags.
+- EP3 is a challenge video with frequent studio cutaways: for gameplay under podcast clips use `work/w6/e3reel.mp4` (clean EP3 gameplay runs only, cam-box detection) — never raw EP3 time ranges.
