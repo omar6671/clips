@@ -9,10 +9,11 @@ from hookimg import render as render_hook
 K = sys.argv[1]
 SRC = {"dmz": "/home/user/src/trailers/dmz.mp4", "story": "/home/user/src/trailers/story.mp4",
        "campaign": "/home/user/src/trailers/campaign.mp4", "pc": "/home/user/src/trailers/pc.mp4",
-       "k1": "/home/user/src/kaydra/part1.mp4", "k2": "/home/user/src/kaydra/part2.mp4"}
+       "k1": "/home/user/src/kaydra/part1.mp4", "k2": "/home/user/src/kaydra/part2.mp4", "fahd": "/home/user/src/fahd.mp4"}
 CROP = {"dmz": "crop=907:680:506:130", "story": "crop=907:680:506:150,eq=gamma=1.3:saturation=1.1",
         "campaign": "crop=907:680:506:150,eq=gamma=1.2",
-        "pc": "crop=1440:1080:240:0", "k1": "crop=1093:820:180:180", "k2": "crop=1093:820:180:180"}
+        "pc": "crop=1440:1080:240:0", "k1": "crop=1093:820:180:180", "k2": "crop=1093:820:180:180",
+        "fahd": "crop=800:600:620:20,eq=gamma=1.3:saturation=1.1"}   # right of the cam box, above the burned-in subtitles
 W, H, VW, VH, VY = 1080, 1920, 1080, 810, 600
 # spoken words -> how they are written in captions
 SUBS = [("مودرن وارفير فور", "مودرن وارفير 4"), ("الدي إم زد", "DMZ"), ("دي إم إيه", "DMA"), ("تي بي إم تو", "TPM 2.0"),

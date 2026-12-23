@@ -1,0 +1,368 @@
+[
+ {
+  "id": "f04",
+  "src": "/home/user/src/fahd.mp4",
+  "start": 1760.0,
+  "end": 1785.5,
+  "top": [
+   18,
+   18,
+   338,
+   300
+  ],
+  "bot": [
+   440,
+   30,
+   1050,
+   933
+  ],
+  "style": "split",
+  "hook": "مطبخ تحوّل لساحة معركة 🔥|ركّز على آخر ثانية 😳",
+  "hookstyle": "box",
+  "color": "bw"
+ },
+ {
+  "id": "f05",
+  "src": "/home/user/src/fahd.mp4",
+  "start": 776,
+  "end": 812,
+  "top": [
+   360,
+   90,
+   1560,
+   878
+  ],
+  "style": "wide",
+  "hook": "معركة كاملة داخل ملعب كورة ⚽💥|مين قال إنها لعبة؟",
+  "hookstyle": "box",
+  "color": "bw"
+ },
+ {
+  "id": "f06",
+  "src": "/home/user/src/fahd.mp4",
+  "start": 2012.0,
+  "end": 2050.0,
+  "top": [
+   360,
+   90,
+   1560,
+   878
+  ],
+  "style": "wide",
+  "hook": "من ممر هادي لسطح مبنى 🌃|والتوتر يزيد كل ثانية 😳",
+  "hookstyle": "s:youtline",
+  "color": "bw"
+ },
+ {
+  "id": "f07",
+  "src": "/home/user/src/fahd.mp4",
+  "start": 1376,
+  "end": 1409,
+  "top": [
+   18,
+   18,
+   338,
+   300
+  ],
+  "bot": [
+   380,
+   40,
+   1300,
+   940
+  ],
+  "style": "boxcam",
+  "hook": "مهمة داخل نايت كلب 🔴|وسط زحمة الناس 👀",
+  "hookstyle": "box",
+  "color": "bw"
+ },
+ {
+  "id": "f08",
+  "src": "/home/user/src/fahd.mp4",
+  "start": 1430,
+  "end": 1462,
+  "top": [
+   18,
+   18,
+   338,
+   300
+  ],
+  "bot": [
+   440,
+   30,
+   1050,
+   933
+  ],
+  "style": "split",
+  "hook": "فهد سال مات بنص المهمة 😂|تتوقع تسويها أحسن منه؟",
+  "hookstyle": "s:yb",
+  "color": "bw"
+ },
+ {
+  "id": "f09",
+  "src": "/home/user/src/fahd.mp4",
+  "start": 1719.0,
+  "end": 1752.0,
+  "top": [
+   360,
+   90,
+   1560,
+   878
+  ],
+  "style": "wide",
+  "hook": "أجمل مشهد في قصة MW4 🌸|ركّز في التفاصيل 😍",
+  "hookstyle": "s:outline",
+  "color": "bw"
+ },
+ {
+  "id": "f10",
+  "src": "/home/user/src/fahd.mp4",
+  "start": 2078,
+  "end": 2125,
+  "top": [
+   18,
+   18,
+   338,
+   300
+  ],
+  "bot": [
+   440,
+   30,
+   1050,
+   933
+  ],
+  "style": "split",
+  "hook": "مطاردة فوق السطوح ❄️🏃|خطوة غلط وتطيح!",
+  "hookstyle": "box",
+  "color": "wb"
+ },
+ {
+  "id": "f11",
+  "src": "/home/user/src/fahd.mp4",
+  "start": 2234,
+  "end": 2275,
+  "top": [
+   18,
+   18,
+   338,
+   300
+  ],
+  "bot": [
+   440,
+   30,
+   1050,
+   933
+  ],
+  "style": "split",
+  "hook": "تكملة أقوى مضاربة في MW4 👊❄️|شوف كيف انتهت 😳",
+  "hookstyle": "box",
+  "color": "bw"
+ },
+ {
+  "id": "f12",
+  "src": "/home/user/src/fahd.mp4",
+  "start": 4216.0,
+  "end": 4252.0,
+  "top": [
+   18,
+   18,
+   338,
+   300
+  ],
+  "bot": [
+   380,
+   40,
+   1300,
+   940
+  ],
+  "style": "boxcam",
+  "hook": "وضع القناص في MW4 🎯|كم طلقة تحتاج؟",
+  "hookstyle": "box",
+  "color": "bw"
+ },
+ {
+  "id": "f13",
+  "src": "/home/user/src/fahd.mp4",
+  "start": 4380,
+  "end": 4420,
+  "top": [
+   18,
+   18,
+   338,
+   300
+  ],
+  "bot": [
+   440,
+   30,
+   1050,
+   933
+  ],
+  "style": "split",
+  "hook": "حاويات وأعداء بكل مكان 📦💥|فهد سال يدبّرها؟",
+  "hookstyle": "s:youtline",
+  "color": "bw"
+ },
+ {
+  "id": "f14",
+  "src": "/home/user/src/fahd.mp4",
+  "start": 4890,
+  "end": 4930,
+  "top": [
+   360,
+   90,
+   1560,
+   878
+  ],
+  "style": "wide",
+  "hook": "شمس وقطارات ورصاص ☀️🚂|من أحلى مراحل MW4",
+  "hookstyle": "box",
+  "color": "bw"
+ },
+ {
+  "id": "f15",
+  "src": "/home/user/src/fahd.mp4",
+  "start": 4560,
+  "end": 4600,
+  "top": [
+   18,
+   18,
+   338,
+   300
+  ],
+  "bot": [
+   380,
+   40,
+   1300,
+   940
+  ],
+  "style": "boxcam",
+  "hook": "بين الحاويات في الظلام 🌙|وأي صوت يكشفك 😳",
+  "hookstyle": "box",
+  "color": "bw"
+ },
+ {
+  "id": "f16",
+  "src": "/home/user/src/fahd.mp4",
+  "start": 1817,
+  "end": 1850,
+  "top": [
+   18,
+   18,
+   338,
+   300
+  ],
+  "bot": [
+   440,
+   30,
+   1050,
+   933
+  ],
+  "style": "split",
+  "hook": "هجوم مفاجئ من ورا الستارة 😳|فهد سال ما توقعها",
+  "hookstyle": "box",
+  "color": "bw"
+ },
+ {
+  "id": "f17",
+  "src": "/home/user/src/fahd.mp4",
+  "start": 820,
+  "end": 856,
+  "top": [
+   18,
+   18,
+   338,
+   300
+  ],
+  "bot": [
+   380,
+   40,
+   1300,
+   940
+  ],
+  "style": "boxcam",
+  "hook": "بعد الملعب.. 🔥|المعركة دخلت المبنى 😳",
+  "hookstyle": "box",
+  "color": "bw"
+ },
+ {
+  "id": "f18",
+  "src": "/home/user/src/fahd.mp4",
+  "start": 4700,
+  "end": 4740,
+  "top": [
+   18,
+   18,
+   338,
+   300
+  ],
+  "bot": [
+   440,
+   30,
+   1050,
+   933
+  ],
+  "style": "split",
+  "hook": "مستودع مليان أعداء 🔫|وش بتسوي لو كنت مكانه؟",
+  "hookstyle": "s:outline",
+  "color": "bw"
+ },
+ {
+  "id": "f19",
+  "src": "/home/user/src/fahd.mp4",
+  "start": 370,
+  "end": 410,
+  "top": [
+   18,
+   18,
+   338,
+   300
+  ],
+  "bot": [
+   440,
+   30,
+   1050,
+   933
+  ],
+  "style": "split",
+  "hook": "في الطريق للمهمة 🌃|والهدوء هذا ما يطمّن 😶",
+  "hookstyle": "box",
+  "color": "wb"
+ },
+ {
+  "id": "f20",
+  "src": "/home/user/src/fahd.mp4",
+  "start": 1000,
+  "end": 1040,
+  "top": [
+   18,
+   18,
+   338,
+   300
+  ],
+  "bot": [
+   380,
+   40,
+   1300,
+   940
+  ],
+  "style": "boxcam",
+  "hook": "غبار ودمار بكل مكان 🌪️|وفهد سال يدوّر طريق",
+  "hookstyle": "box",
+  "color": "bw"
+ },
+ {
+  "id": "f21",
+  "src": "/home/user/src/fahd.mp4",
+  "start": 4330.0,
+  "end": 4372.0,
+  "top": [
+   360,
+   90,
+   1560,
+   878
+  ],
+  "style": "wide",
+  "hook": "اقتحام المستودع الأحمر 🔴|والأعداء ما وقفوا 💥",
+  "hookstyle": "s:youtline",
+  "color": "bw"
+ }
+]
