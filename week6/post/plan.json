@@ -110,11 +110,6 @@
   "tt": "c04_tt.txt"
  },
  {
-  "due": "2026-12-26T17:00",
-  "path": "week6/pod_p04.mp4",
-  "tt": "p04_tt.txt"
- },
- {
   "due": "2026-12-26T19:00",
   "path": "week6/fahd_f06.mp4",
   "tt": "f06_tt.txt"
@@ -125,24 +120,9 @@
   "tt": "f12_tt.txt"
  },
  {
-  "due": "2026-12-27T11:00",
-  "path": "week6/pod_p08.mp4",
-  "tt": "p08_tt.txt"
- },
- {
   "due": "2026-12-27T13:00",
   "path": "week6/fahd_f14.mp4",
   "tt": "f14_tt.txt"
- },
- {
-  "due": "2026-12-27T15:00",
-  "path": "week6/cambo_c03.mp4",
-  "tt": "c03_tt.txt"
- },
- {
-  "due": "2026-12-27T17:00",
-  "path": "week6/pod_p03.mp4",
-  "tt": "p03_tt.txt"
  },
  {
   "due": "2026-12-27T19:00",
@@ -155,24 +135,9 @@
   "tt": "f17_tt.txt"
  },
  {
-  "due": "2026-12-28T11:00",
-  "path": "week6/pod_p09.mp4",
-  "tt": "p09_tt.txt"
- },
- {
   "due": "2026-12-28T13:00",
   "path": "week6/fahd_f18.mp4",
   "tt": "f18_tt.txt"
- },
- {
-  "due": "2026-12-28T15:00",
-  "path": "week6/cambo_c05.mp4",
-  "tt": "c05_tt.txt"
- },
- {
-  "due": "2026-12-28T17:00",
-  "path": "week6/pod_p06.mp4",
-  "tt": "p06_tt.txt"
  },
  {
   "due": "2026-12-28T19:00",
@@ -185,11 +150,6 @@
   "tt": "f19_tt.txt"
  },
  {
-  "due": "2026-12-29T11:00",
-  "path": "week6/pod_p11.mp4",
-  "tt": "p11_tt.txt"
- },
- {
   "due": "2026-12-29T13:00",
   "path": "week6/fahd_f20.mp4",
   "tt": "f20_tt.txt"
@@ -198,11 +158,6 @@
   "due": "2026-12-29T15:00",
   "path": "week6/cambo_c06.mp4",
   "tt": "c06_tt.txt"
- },
- {
-  "due": "2026-12-29T17:00",
-  "path": "week6/pod_p12.mp4",
-  "tt": "p12_tt.txt"
  },
  {
   "due": "2026-12-29T19:00",

@@ -114,3 +114,15 @@ Read this whole file before doing anything.
 - Queue limit 10: no daily routine any more — set a ONE-SHOT reminder (send_later) before the queue runs out, then run topup again.
 - Fahd Sal speaks English; the story scenes carry burned-in Arabic subtitles with speaker labels — captions are rewritten from those (yellow labels `<y>…</y>` in render6). Avoid scenes with North Korean leader portraits/flags.
 - EP3 is a challenge video with frequent studio cutaways: for gameplay under podcast clips use `work/w6/e3reel.mp4` (clean EP3 gameplay runs only, cam-box detection) — never raw EP3 time ranges.
+
+## ONLY TWO SOURCES (owner, 2026-12-25)
+- From now on use **ONLY the Fahd Sal gameplay video and the Cambotar video** (both for the main picture and for gameplay underneath). No podcast EP1/EP2/EP3, no Bashar, no Kaydra, no EP3 reel.
+- The podcast clips and cambo_c03/c05 (EP3 gameplay underneath) that were not in Buffer yet were taken out of `week6/post/plan.json`.
+- Owner wants quality over quantity: "hero" clips, chosen from scratch, every detail polished.
+
+## Hero clips (`hero/`, scripts in `tools/hero/`, 2026-12-25)
+- `hero/fahd_makarov.mp4` (26 s): Price vs Makarov, black-and-white flashback to Soap's death, beating, Fahd's reaction. `hero/cambo_90vs780.mp4` (28 s): "which one is 780 FPS, 1 or 2?" split picture, 4 numbered settings, counter 90 -> 780, reveal, list to save. Captions in `hero/post/`.
+- `week6/cambo_c06.mp4` is the same moment as the Cambotar hero clip: post only one of the two.
+- 780 FPS is WITH DLSS 6X frame generation (the benchmark's own bar shows ~120-140): always mention the frame generation.
+- What made them good: facecam sharpened with an upscaler (`srcam.py`), voice separated from game sound (`sep.py`), separate voice/game/effects levels with ducking, zooms that follow the action, 50% slow motion from the 60 fps source, stray frames checked at every cut, swear words muted, captions transcribed back from the final mix.
+- English inside Arabic lines: join words with `_` (`Ray_Tracing`) so the order stays correct.
