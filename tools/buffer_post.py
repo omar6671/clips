@@ -6,6 +6,8 @@ inp = {"channelId": ch, "text": text, "schedulingType": "automatic", "mode": ("s
        "needsApproval": False, "assets": [{"video": {"url": url}}]}
 if svc == "instagram":
     inp["metadata"] = {"instagram": {"type": "reel", "shouldShareToFeed": True}}
+if svc == "tiktok":  # owner rule 2026-12-27: AI label on every clip
+    inp["metadata"] = {"tiktok": {"isAiGenerated": True}}
 if due != "now":
     inp["dueAt"] = due
 q = """mutation($input: CreatePostInput!) { createPost(input: $input) {

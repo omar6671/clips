@@ -126,3 +126,7 @@ Read this whole file before doing anything.
 - 780 FPS is WITH DLSS 6X frame generation (the benchmark's own bar shows ~120-140): always mention the frame generation.
 - What made them good: facecam sharpened with an upscaler (`srcam.py`), voice separated from game sound (`sep.py`), separate voice/game/effects levels with ducking, zooms that follow the action, 50% slow motion from the 60 fps source, stray frames checked at every cut, swear words muted, captions transcribed back from the final mix.
 - English inside Arabic lines: join words with `_` (`Ray_Tracing`) so the order stays correct.
+
+## AI label + next batch (owner, 2026-12-27)
+- **Every TikTok post gets the AI-generated label** through Buffer (`metadata.tiktok.isAiGenerated: true`; `tools/buffer_post.py` sets it by default).
+- **Next batch (only when the owner says start):** mix two styles: split screen AND the normal horizontal one (`viral/fahd_korea.mp4` style: 16:9 video on black, 2-line hook in a yellow box with black text above it for the whole clip; scripts `tools/hero/fahd_korea.py`, `fahd_korea2.py`).
