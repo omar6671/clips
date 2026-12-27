@@ -23,5 +23,25 @@
   "due": "2026-12-29T19:00",
   "path": "week7/horiz_h4.mp4",
   "tt": "h4_tt.txt"
+ },
+ {
+  "due": "2026-12-30T13:00",
+  "path": "week7/split_s2.mp4",
+  "tt": "s2_tt.txt"
+ },
+ {
+  "due": "2026-12-30T19:00",
+  "path": "week7/split_s1.mp4",
+  "tt": "s1_tt.txt"
+ },
+ {
+  "due": "2026-12-31T13:00",
+  "path": "week7/split_s4.mp4",
+  "tt": "s4_tt.txt"
+ },
+ {
+  "due": "2026-12-31T19:00",
+  "path": "week7/split_s3.mp4",
+  "tt": "s3_tt.txt"
  }
 ]

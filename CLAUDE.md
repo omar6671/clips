@@ -130,3 +130,10 @@ Read this whole file before doing anything.
 ## AI label + next batch (owner, 2026-12-27)
 - **Every TikTok post gets the AI-generated label** through Buffer (`metadata.tiktok.isAiGenerated: true`; `tools/buffer_post.py` sets it by default).
 - **Next batch (only when the owner says start):** mix two styles: split screen AND the normal horizontal one (`viral/fahd_korea.mp4` style: 16:9 video on black, 2-line hook in a yellow box with black text above it for the whole clip; scripts `tools/hero/fahd_korea.py`, `fahd_korea2.py`).
+
+## Week 7 (from 2026-12-27): both styles mixed, 3 TikTok posts/day (09:00, 13:00, 19:00 UTC)
+- Horizontal style: `tools/hero/horiz.py CONFIG.json OUT.mp4`. Split-screen style: `tools/hero/split.py` (camera follows the face, same sound chain). Configs used are in `week7/cfg/`.
+- `week7/horiz_h1..h5` (Fahd story scenes) and `week7/split_s1..s4` (s1 Fahd elevator, s2-s4 Cambotar). Plan `week7/post/plan.json`; older week 6 Fahd clips were moved to the 09:00 slots up to Jan 3.
+- Queue limit is 10, so `tools/topup.py week7/post/plan.json` runs again from one-shot reminders.
+- Story scenes with dialogue hold viewers best (about 10 s average against 4-5 s for pure shooting). Hooks: no Gulf words that other Arabs may not understand.
+- Fahd source ranges used here: 116-122, 149-175, 1525-1562, 2732-2748, 2789-2859, 3678-3723, 3946-4024, 5055-5134 (4252-4300 as footage underneath). Cambotar: 191-211, 458-498, 853-870.
