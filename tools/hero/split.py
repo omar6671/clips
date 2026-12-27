@@ -45,6 +45,7 @@ def part(a):
         t = src_t(i); seg = [s for s in range(len(SEG)) if i >= sum(NF[:s])][-1]
         if mk != seg: main and main.close(); main = hl.Pipe(SRC[C["src"]], 0, t); mk = seg
         im = main.get(t)
+        if C.get("game") and C.get("gg", 1.4) > 1.6: im = cv2.bilateralFilter(im, 5, 14, 5)   # dark scenes: smooth the noise before brightening
         if C.get("sr"):
             n = int(round((t - .001) * 60)); q = next((p for p in (f"{C['sr']}/om_{n + d:06d}.jpg" for d in (0, 1, -1)) if os.path.exists(p)), None); assert q, (t, n)
             z = cv2.imread(q); h, w = z.shape[:2]; x, y, ww = C.get("camcrop", [0, 0, w]); c = z[y:y + ww * HF // W, x:x + ww]; top = hl.sharpen(cv2.resize(c, (W, HF), interpolation=cv2.INTER_AREA if c.shape[1] > W else cv2.INTER_CUBIC), .2)
@@ -52,7 +53,8 @@ def part(a):
             _, x, y, w, h, ch = last(C["cam"], t); cx, cy = tr[i]; s = HF / ch; top = hl.warp(im, cx, cy + ch * C.get("drop", .06), ch, W, HF, lim=(x, y, x + w, y + h)); top = hl.sharpen(top, .35 if s < 2 else .7, 1.2 if s < 2 else 2.2)
             if s > 2: top = cv2.bilateralFilter(top, 5, 12, 5)
         if C.get("game"):
-            cx, cy, ch = hl.kf(C["game"], t); y0, y1 = (130, 985) if t < C.get("lbox", 0) else (0, 1080); g = hl.warp(im, cx, cy, ch, W, HF, lim=(366, y0, 1920, y1)); g = hl.nored(g, C.get("nored", .5)); g = hl.sharpen(cv2.LUT(cv2.fastNlMeansDenoisingColored(g, None, 2, 2, 3, 7) if C.get("dn") else g, lut(C.get("gg", 1.4))), .35)
+            cx, cy, ch = hl.kf(C["game"], t); y0, y1 = (130, 985) if t < C.get("lbox", 0) else (0, 1080); g = hl.warp(im, cx, cy, ch, W, HF, lim=(366, y0, 1920, y1)); g = hl.nored(g, C.get("nored", .5)); g = hl.sharpen(cv2.LUT(cv2.fastNlMeansDenoisingColored(g, None, 2, 2, 3, 7) if C.get("dn") else g, lut(C.get("gg", 1.4))), .35); g = hl.nored(g, C.get("nored", .5))
+            if any(p <= t < q for p, q in C.get("gray", [])): y = cv2.cvtColor(g, cv2.COLOR_BGR2GRAY).astype(np.float32); g = np.clip(np.dstack([y * 1.06, y * 1.02, y * .86]), 0, 255).astype(np.uint8)   # hides blood for a few frames (cold tint)
         else:
             b = last(C["bot"], t); t0, f, ft, sp, x0, y0, w0, x1, y1, w1, dur, gm = b; u = hl.ease((t - t0) / dur) if dur else 0; q = ft + (t - t0) * sp
             if f == C["src"] and sp == 1 and abs(q - t) < .002: g = im
