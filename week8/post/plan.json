@@ -45,6 +45,11 @@
   "tt": "h10_tt.txt"
  },
  {
+  "due": "2027-01-01T09:00",
+  "path": "week6/fahd_f19.mp4",
+  "tt": "../../week6/post/f19_tt.txt"
+ },
+ {
   "due": "2027-01-01T11:30",
   "path": "week8/horiz_h7.mp4",
   "tt": "h7_tt.txt"
@@ -58,5 +63,15 @@
   "due": "2027-01-01T16:30",
   "path": "week8/horiz_h13.mp4",
   "tt": "h13_tt.txt"
+ },
+ {
+  "due": "2027-01-01T19:00",
+  "path": "week6/fahd_f20.mp4",
+  "tt": "../../week6/post/f20_tt.txt"
+ },
+ {
+  "due": "2027-01-02T09:00",
+  "path": "week6/fahd_f21.mp4",
+  "tt": "../../week6/post/f21_tt.txt"
  }
 ]

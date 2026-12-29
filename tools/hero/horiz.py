@@ -50,7 +50,7 @@ def audio():
         e=np.ones(n,np.float32)
         for m0,m1 in C.get("mute",[]): e[(t>m0)&(t<m1)]=0
         e=np.convolve(np.pad(e,240,mode="edge"),np.ones(480)/480,"same")[240:-240][:,None]
-        x=v*e*10**(G/20)[:,None]+bd*(.35+.65*e)*10**(B/20)[:,None]; f=int(.02*R); z=np.linspace(0,1,f)[:,None]; 
+        x=v*e*10**(G/20)[:,None]+bd*(C.get("mb",.35)+(1-C.get("mb",.35))*e)*10**(B/20)[:,None]; f=int(.02*R); z=np.linspace(0,1,f)[:,None]; 
         if q==0 or abs(SEG[q-1][1]-a)>1e-3: x[:f]*=z
         if q==len(SEG)-1 or abs(SEG[q+1][0]-b)>1e-3: x[-f:]*=z[::-1]
         if q and C.get("xf") and abs(SEG[q-1][1]-a)>1e-3:   # game sound of the previous part fades out under the new part

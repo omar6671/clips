@@ -137,3 +137,10 @@ Read this whole file before doing anything.
 - Queue limit is 10, so `tools/topup.py week7/post/plan.json` runs again from one-shot reminders.
 - Story scenes with dialogue hold viewers best (about 10 s average against 4-5 s for pure shooting). Hooks: no Gulf words that other Arabs may not understand.
 - Fahd source ranges used here: 116-122, 149-175, 1525-1562, 2732-2748, 2789-2859, 3678-3723, 3946-4024, 5055-5134 (4252-4300 as footage underneath). Cambotar: 191-211, 458-498, 853-870.
+
+## Week 8 (from 2026-12-29): 5 TikTok posts/day (09:00, 11:30, 14:00, 16:30, 19:00 UTC; Dec 29: 04:50, 09:00, 13:00, 16:00, 19:00)
+- Owner's example: @gamirssaudi video 7724310475550264615, ~240k views: Fahd story scene, funeral + paper (source 2618-2712), hook on the seam between camera and game. Our version `week8/split_v1.mp4` (posted Dec 29) in OUR split-screen style; variation `horiz_h11` (same paper, other hook and format) on Jan 1. Do not make many versions of the same scene (flag risk).
+- `week8/horiz_h6..h13`: story scenes with dialogue (horizontal, because the burned-in subtitles get cut off in split screen). Split screen fits scenes without dialogue.
+- Plan `week8/post/plan.json` (Dec 29 - Jan 2 09:00); week 7's last clips moved into it. New clips are needed from Jan 2.
+- New tool options: horiz.py `xf` (crossfade game sound at cuts), `mb` (background level during mutes), `bg` (background gain over time); split.py `up` (lift the hook box, px).
+- Fahd ranges used: 44-84, 203-249, 2392-2457, 2492-2539, 2557-2607, 2627-2731, 3246-3304.
