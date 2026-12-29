@@ -53,6 +53,9 @@ def audio():
         x=v*e*10**(G/20)[:,None]+bd*(.35+.65*e)*10**(B/20)[:,None]; f=int(.02*R); z=np.linspace(0,1,f)[:,None]; 
         if q==0 or abs(SEG[q-1][1]-a)>1e-3: x[:f]*=z
         if q==len(SEG)-1 or abs(SEG[q+1][0]-b)>1e-3: x[-f:]*=z[::-1]
+        if q and C.get("xf") and abs(SEG[q-1][1]-a)>1e-3:   # game sound of the previous part fades out under the new part
+            pb=SEG[q-1][1]; o,_,b0=[s for s in st if s[0]<=pb][-1]; j=round((pb-o)*R); w=min(int(C["xf"]*R),n,len(b0)-j); u=np.linspace(0,1,w)[:,None]
+            x[:w]+=b0[j:j+w]*np.cos(u*np.pi/2)*10**(B[:w]/20)[:,None]-bd[:w]*(1-np.sin(u*np.pi/2))*10**(B[:w]/20)[:,None]
         outs.append(x)
     m=np.concatenate(outs); f=int(C.get("fadeout",.3)*R); m[-f:]*=np.linspace(1,0,f)[:,None]; m.astype(np.float32).tofile(f"{name}.f32")
     subprocess.run(f"ffmpeg -v error -y -f f32le -ar 48000 -ac 2 -i {name}.f32 -af 'acompressor=threshold=-20dB:ratio=3:attack=8:release=180:makeup=3,alimiter=limit=0.8:level=0' -c:a pcm_f32le {name}_c.wav",shell=True,check=True)

@@ -5,7 +5,7 @@ from PIL import Image, ImageDraw, ImageFont
 FONT = "/usr/share/fonts/truetype/vazirmatn/Vazirmatn-Bold.ttf"
 EMOJI = "/usr/share/fonts/truetype/noto/NotoColorEmoji.ttf"
 B = "[\U0001F000-\U0001FAFF\u2600-\u27BF\u2B00-\u2BFF]"
-EMOJI_RE = re.compile(f"({B}(?:[\uFE0F\U0001F3FB-\U0001F3FF]|\u200D{B})*)")
+EMOJI_RE = re.compile(f"([\U0001F1E6-\U0001F1FF]{{2}}|{B}(?:[\uFE0F\U0001F3FB-\U0001F3FF]|\u200D{B})*)")
 
 
 def _join_latin(text):

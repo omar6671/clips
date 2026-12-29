@@ -38,7 +38,7 @@ def track():
             print("shot", C["cam"][ids[s]][0], "faces", len(K), "centre", med.round()); s = i
     return out
 def part(a):
-    k, f0, f1, tr = a; o = f"{name}_{k}.mp4"; hk = cv2.imread(f"{name}_hook.png", -1); hh, hw = hk.shape[:2]; hx, hy = (W - hw) // 2, HF - hh // 2; al = hk[..., 3:] / 255.
+    k, f0, f1, tr = a; o = f"{name}_{k}.mp4"; hk = cv2.imread(f"{name}_hook.png", -1); hh, hw = hk.shape[:2]; hx, hy = (W - hw) // 2, HF - hh // 2 - C.get("up", 0); al = hk[..., 3:] / 255.
     e = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "bgr24", "-s", "1080x1920", "-r", str(F), "-i", "-", "-vf", "scale=out_color_matrix=bt709:out_range=tv,format=yuv420p", "-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709", "-c:v", "libx264", "-preset", "medium", "-crf", "18", "-maxrate", "14M", "-bufsize", "28M", "-g", "60", "-threads", "1", o], stdin=subprocess.PIPE)
     main = sub = None; mk = sk = None; still = {}; fr = np.zeros((1920, W, 3), np.uint8)
     for i in range(f0, f1):
