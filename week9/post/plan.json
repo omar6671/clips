@@ -1,0 +1,52 @@
+[
+ {
+  "due": "2027-01-02T09:00",
+  "path": "week6/fahd_f21.mp4",
+  "tt": "../../week6/post/f21_tt.txt"
+ },
+ {
+  "due": "2027-01-02T11:30",
+  "path": "week9/split_s1.mp4",
+  "tt": "s1_tt.txt"
+ },
+ {
+  "due": "2027-01-02T14:00",
+  "path": "week9/split_s6.mp4",
+  "tt": "s6_tt.txt"
+ },
+ {
+  "due": "2027-01-02T16:30",
+  "path": "week9/horiz_h15.mp4",
+  "tt": "h15_tt.txt"
+ },
+ {
+  "due": "2027-01-02T19:00",
+  "path": "week9/split_s3.mp4",
+  "tt": "s3_tt.txt"
+ },
+ {
+  "due": "2027-01-03T09:00",
+  "path": "week9/horiz_h16.mp4",
+  "tt": "h16_tt.txt"
+ },
+ {
+  "due": "2027-01-03T11:30",
+  "path": "week9/split_s4.mp4",
+  "tt": "s4_tt.txt"
+ },
+ {
+  "due": "2027-01-03T14:00",
+  "path": "week9/split_s2.mp4",
+  "tt": "s2_tt.txt"
+ },
+ {
+  "due": "2027-01-03T16:30",
+  "path": "week9/horiz_h14.mp4",
+  "tt": "h14_tt.txt"
+ },
+ {
+  "due": "2027-01-03T19:00",
+  "path": "week9/split_s5.mp4",
+  "tt": "s5_tt.txt"
+ }
+]
