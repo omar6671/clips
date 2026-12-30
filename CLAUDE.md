@@ -144,3 +144,10 @@ Read this whole file before doing anything.
 - Plan `week8/post/plan.json` (Dec 29 - Jan 2 09:00); week 7's last clips moved into it. New clips are needed from Jan 2.
 - New tool options: horiz.py `xf` (crossfade game sound at cuts), `mb` (background level during mutes), `bg` (background gain over time); split.py `up` (lift the hook box, px).
 - Fahd ranges used: 44-84, 203-249, 2392-2457, 2492-2539, 2557-2607, 2627-2731, 3246-3304.
+
+## Week 9 (Jan 2 - Jan 3, made 2026-12-30): 5 TikTok posts/day (09:00, 11:30, 14:00, 16:30, 19:00 UTC)
+- Best clip so far: `week8/split_v1` (funeral scene, split screen): 1,144 views and 16.7 s average watch on day 2, against 200-450 views for the others. Recipe: story scene with dialogue + split screen + hook on the seam.
+- Story scenes DO fit split screen (crop width 794 px around x=960) when the burned-in subtitle line is under ~850 px wide in the source; check with a preview first. Wider lines: use the horizontal style.
+- `week9/split_s1..s5` (Fahd story scenes), `split_s6` (Cambotar), `horiz_h14..h16`. Configs `week9/cfg/`, plan `week9/post/plan.json` (also holds week 6 f21).
+- Fahd ranges used here: 84-116.5, 249-272.7, 338.7-363, 2313.7-2321, 2340-2392, 2467-2490, 3351-3363, 3415-3440, 3853-3884, 3917-3941. Cambotar: 1341-1359.
+- The two source videos are nearly used up: no strong unused moments left. A new source video from the owner is needed for Jan 4 onwards. Never fill days with weak clips.
