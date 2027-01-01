@@ -3,7 +3,7 @@ usage: topup.py PLAN.json [--dry]
 PLAN: [{"due": "2026-11-23T16:00", "path": "week1/pod_p2.mp4", "tt": "caption file", "x": "caption file"}, ...]
 Each item is sent to TikTok + X. Items already scheduled/sent are recorded in PLAN.state.json and never sent twice;
 items whose time has passed are skipped. Video must already be pushed to the branch (raw URL)."""
-import json, os, subprocess, sys, datetime
+import time, json, os, subprocess, sys, datetime
 
 BRANCH = "claude/affectionate-hawking-iom3sr"
 RAW = f"https://raw.githubusercontent.com/omar6671/clips/{BRANCH}/"
@@ -39,13 +39,18 @@ for it in sorted(plan, key=lambda x: x["due"]):
         if state.get(key): continue
         if count[k] >= LIMIT: continue
         if dry: print("would schedule", key); continue
-        r = subprocess.run(["python3", "/home/user/clips/tools/buffer_post.py", cid, svc, RAW + it["path"], it["due"] + ":00Z",
-                            os.path.join(base, it[k])], capture_output=True, text=True).stdout
-        ok = '"status":"scheduled"' in r
+        for attempt in range(4):   # "could not be read from its URL" is temporary
+            r = subprocess.run(["python3", "/home/user/clips/tools/buffer_post.py", cid, svc, RAW + it["path"], it["due"] + ":00Z",
+                                os.path.join(base, it[k])], capture_output=True, text=True).stdout
+            ok = '"status":"scheduled"' in r
+            if ok or "could not be read" not in r: break
+            time.sleep(8)
         print(key, "OK" if ok else r.strip()[:200])
         if ok:
             state[key] = True; count[k] += 1
             open(os.path.join(base, "log.txt"), "a").write(f'{it["due"]}Z {it["path"]} {svc} scheduled (topup)\n')
+        else:
+            json.dump(state, open(state_p, "w"), indent=0); raise SystemExit("slot NOT filled, stopped so later items don't take its place: run again later")
     if all(count[k] >= LIMIT for k in ("tt",)): break
 json.dump(state, open(state_p, "w"), indent=0)
 print("queue:", count)
