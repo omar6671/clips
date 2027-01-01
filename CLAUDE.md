@@ -151,3 +151,10 @@ Read this whole file before doing anything.
 - `week9/split_s1..s5` (Fahd story scenes), `split_s6` (Cambotar), `horiz_h14..h16`. Configs `week9/cfg/`, plan `week9/post/plan.json` (also holds week 6 f21).
 - Fahd ranges used here: 84-116.5, 249-272.7, 338.7-363, 2313.7-2321, 2340-2392, 2467-2490, 3351-3363, 3415-3440, 3853-3884, 3917-3941. Cambotar: 1341-1359.
 - The two source videos are nearly used up: no strong unused moments left. A new source video from the owner is needed for Jan 4 onwards. Never fill days with weak clips.
+
+## Week 10 (Jan 1 - Jan 7 2027): copy the viral North Korea clips (owner, 2027-01-01)
+- Owner sent 7 TikTok examples (60k-670k views; gamirssaudi, fjdkvdgfhbi). All are Fahd Sal's **North Korea story scenes**. ~80% of the week must be clips from 3 categories: **cat 1** same hook as the example, other colour, other first/last seconds (once per example: a1-a6); **cat 2** rephrased hook + small changes (b1-b6); **cat 3** new clips inspired by them (c1-c10, d1, d3, e1, e2; the most). The other ~20%: week 8/9 clips.
+- What they share: hook names "زعيم كوريا الشمالية" + 🇰🇵💀, the **whole 16:9 game picture with its burned-in subtitles**, 38-82 s, almost no cuts. Our own best clips are the same scenes.
+- Tool `tools/hero/boxcam.py CONFIG.json OUT.mp4`: square camera box on top, hook on the seam, full game picture below, dim blurred background (`flip` = hook on top, game, camera below). Configs `week10/cfg/`, plan `week10/post/plan.json` (35 slots incl. Jan 1 09:00, 5/day).
+- Keep versions of the same scene days apart (a second version 2 h later got 3 views). Example 7725131076993109287 is age-restricted by TikTok: not viewable. Avoid the hanging scene (3590-3676), blood (3304-3322) and the line at 3784-3792 (real politics).
+- **Don't send finished clips in the chat: just schedule them** (owner, 2027-01-01), unless he asks to see them.
