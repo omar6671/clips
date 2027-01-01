@@ -11,7 +11,7 @@ NF=[round((s[1]-s[0])*F) for s in SEG]; N=sum(NF)
 def hook():
     sys.path.insert(0,"/home/user/clips/tools"); import hookimg as h
     h.FONT="/usr/share/fonts/truetype/vazirmatn/Vazirmatn-Black.ttf"
-    h.render(C["hook"],f"{name}_hook.png",max_w=1040,size=C.get("size",66),pad_x=34,pad_y=6,radius=26,single=True,bg=(255,214,10,255),gap=-14)
+    h.render(C["hook"],f"{name}_hook.png",max_w=1040,size=C.get("size",66),pad_x=34,pad_y=6,radius=26,single=True,fg=(255,255,255,255) if C.get("color")=="black" else (0,0,0,255),bg={"white":(255,255,255,255),"black":(0,0,0,255)}.get(C.get("color"),(255,214,10,255)),gap=-14)
 def part(k,f0,f1):
     o=f"{name}_{k}.mp4"; n=f1-f0; hy=C.get("hy",400); g0=[]
     e=subprocess.Popen(["ffmpeg","-v","error","-y","-f","rawvideo","-pix_fmt","yuv444p","-s",f"{W}x{H}","-r",str(F),"-i","-","-i",f"{name}_hook.png","-filter_complex",f"[0]pad=1080:1920:0:640:black[v];[v][1]overlay=0:{hy},format=yuv420p","-c:v","libx264","-preset","medium","-crf","18","-maxrate","14M","-bufsize","28M","-g","60","-threads","2",o],stdin=subprocess.PIPE)
