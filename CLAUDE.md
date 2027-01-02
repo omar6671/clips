@@ -158,3 +158,13 @@ Read this whole file before doing anything.
 - Tool `tools/hero/boxcam.py CONFIG.json OUT.mp4`: square camera box on top, hook on the seam, full game picture below, dim blurred background (`flip` = hook on top, game, camera below). Configs `week10/cfg/`, plan `week10/post/plan.json` (35 slots incl. Jan 1 09:00, 5/day).
 - Keep versions of the same scene days apart (a second version 2 h later got 3 views). Example 7725131076993109287 is age-restricted by TikTok: not viewable. Avoid the hanging scene (3590-3676), blood (3304-3322) and the line at 3784-3792 (real politics).
 - **Don't send finished clips in the chat: just schedule them** (owner, 2027-01-01), unless he asks to see them.
+
+## Week 11 (from 2027-01-02): Cambotar + Fahd gameplay split style (owner, 2027-01-02)
+- **Mix per 5 posts/day: 60% this new style, 30% Korea style (week 10 clips), 10% other strong clips.**
+- New style: split screen, hook on the seam for the whole clip, sound = Cambotar only (gameplay silent), hook is about what Cambotar says. Two versions, alternated: **A** Cambotar on top / Fahd gameplay below; **B** (`"flip": true`) Fahd gameplay on top / Cambotar below.
+- **Fahd's camera must never be visible:** gameplay crop x0 >= 366 always (used: x0 482, y0 10, w 956, which also cuts the subtitles).
+- Tool `tools/hero/split.py` (new: `flip`, black hook, `"ui"` = fixed crop for settings screens). `bot` times are SOURCE times of the Cambotar clip. Configs `week11/cfg/`, plan `week11/post/plan.json` (Jan 2 14:00 - Jan 7 19:00).
+- Cambotar ranges used (m1-m18): 55-68, 157-181, 270-290, 344-358, 371-397, 406-418, 513-530, 554-564, 655-668, 683-700, 736-746, 759-770, 790-794, 799-826, 952-965, 1013-1027, 1141-1152, 1174-1181, 1234-1259, 1317-1339. Little unused Cambotar material is left: a new source is needed for this style after Jan 7.
+- Bright Fahd action for gameplay halves: 744-804 (gamma 1.35), 1784-1794, 2130-2160, 4806-4853, 4914-4934, 4952-5003, 5007-5030. Avoid red damage screens and the objective text (786-788, 4948-4953, 4866-4868, 5031+).
+- Week 10 clips not used in this plan stay in reserve: a5, a6, b2-b6, c7, c10, d1, d3, e1, e2.
+- Run only ONE `sep.py` at a time (two run out of memory).
