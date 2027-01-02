@@ -1,0 +1,142 @@
+[
+ {
+  "due": "2027-01-02T14:00",
+  "path": "week11/m1.mp4",
+  "tt": "m1_tt.txt"
+ },
+ {
+  "due": "2027-01-02T16:30",
+  "path": "week11/m2.mp4",
+  "tt": "m2_tt.txt"
+ },
+ {
+  "due": "2027-01-02T19:00",
+  "path": "week11/m3.mp4",
+  "tt": "m3_tt.txt"
+ },
+ {
+  "due": "2027-01-03T09:00",
+  "path": "week11/m5.mp4",
+  "tt": "m5_tt.txt"
+ },
+ {
+  "due": "2027-01-03T11:30",
+  "path": "week10/c9.mp4",
+  "tt": "../../week10/post/c9_tt.txt"
+ },
+ {
+  "due": "2027-01-03T14:00",
+  "path": "week11/m6.mp4",
+  "tt": "m6_tt.txt"
+ },
+ {
+  "due": "2027-01-03T16:30",
+  "path": "week10/c3.mp4",
+  "tt": "../../week10/post/c3_tt.txt"
+ },
+ {
+  "due": "2027-01-03T19:00",
+  "path": "week11/m4.mp4",
+  "tt": "m4_tt.txt"
+ },
+ {
+  "due": "2027-01-04T09:00",
+  "path": "week11/m8.mp4",
+  "tt": "m8_tt.txt"
+ },
+ {
+  "due": "2027-01-04T11:30",
+  "path": "week9/split_s1.mp4",
+  "tt": "../../week9/post/s1_tt.txt"
+ },
+ {
+  "due": "2027-01-04T14:00",
+  "path": "week11/m7.mp4",
+  "tt": "m7_tt.txt"
+ },
+ {
+  "due": "2027-01-04T16:30",
+  "path": "week10/c4.mp4",
+  "tt": "../../week10/post/c4_tt.txt"
+ },
+ {
+  "due": "2027-01-04T19:00",
+  "path": "week11/m10.mp4",
+  "tt": "m10_tt.txt"
+ },
+ {
+  "due": "2027-01-05T09:00",
+  "path": "week11/m9.mp4",
+  "tt": "m9_tt.txt"
+ },
+ {
+  "due": "2027-01-05T11:30",
+  "path": "week10/a4.mp4",
+  "tt": "../../week10/post/a4_tt.txt"
+ },
+ {
+  "due": "2027-01-05T14:00",
+  "path": "week11/m11.mp4",
+  "tt": "m11_tt.txt"
+ },
+ {
+  "due": "2027-01-05T16:30",
+  "path": "week10/c8.mp4",
+  "tt": "../../week10/post/c8_tt.txt"
+ },
+ {
+  "due": "2027-01-05T19:00",
+  "path": "week11/m12.mp4",
+  "tt": "m12_tt.txt"
+ },
+ {
+  "due": "2027-01-06T09:00",
+  "path": "week11/m13.mp4",
+  "tt": "m13_tt.txt"
+ },
+ {
+  "due": "2027-01-06T11:30",
+  "path": "week9/horiz_h15.mp4",
+  "tt": "../../week9/post/h15_tt.txt"
+ },
+ {
+  "due": "2027-01-06T14:00",
+  "path": "week11/m14.mp4",
+  "tt": "m14_tt.txt"
+ },
+ {
+  "due": "2027-01-06T16:30",
+  "path": "week10/c2.mp4",
+  "tt": "../../week10/post/c2_tt.txt"
+ },
+ {
+  "due": "2027-01-06T19:00",
+  "path": "week11/m15.mp4",
+  "tt": "m15_tt.txt"
+ },
+ {
+  "due": "2027-01-07T09:00",
+  "path": "week11/m18.mp4",
+  "tt": "m18_tt.txt"
+ },
+ {
+  "due": "2027-01-07T11:30",
+  "path": "week9/horiz_h16.mp4",
+  "tt": "../../week9/post/h16_tt.txt"
+ },
+ {
+  "due": "2027-01-07T14:00",
+  "path": "week11/m16.mp4",
+  "tt": "m16_tt.txt"
+ },
+ {
+  "due": "2027-01-07T16:30",
+  "path": "week10/c5.mp4",
+  "tt": "../../week10/post/c5_tt.txt"
+ },
+ {
+  "due": "2027-01-07T19:00",
+  "path": "week11/m17.mp4",
+  "tt": "m17_tt.txt"
+ }
+]

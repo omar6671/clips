@@ -1,7 +1,9 @@
 # Split-screen style: camera on top, gameplay / settings below, 2-line hook box on the seam for the whole clip.
 # split.py CONFIG.json OUT.mp4 [v|a|all]   run in a work dir. Sound chain is shared with horiz.py (same config keys: stems, mute, bed...).
-# config: src "fahd"|"cambo", hook, color "yellow"|"white", seg [[start,end,gamma],...],
+# config: src "fahd"|"cambo", hook, color "yellow"|"white"|"black", seg [[start,end,gamma],...],
 #   cam: [[t0, x,y,w,h, crop_h], ...]  region the crop may use from source time t0 on; the crop follows the face
+#        an 8th-style marker "ui" as 7th item = fixed crop (settings / picture shot without the big camera)
+#   flip: true = gameplay on top, camera below;  lim: [x0,y0,x1,y1] clean area of the gameplay (default keeps the facecam box out)
 #        or "sr": folder of upscaled facecam frames from srcam.py (fahd)
 #   bot: [[t0, file, file_time, speed(0 = still), x0,y0,w0, x1,y1,w1, dur, gamma], ...]   box moves from 0 to 1 over dur seconds (width:height = 9:8)
 #   game: [[t, cx, cy, ch], ...] follow keys for the fahd gameplay (instead of bot), gg = gamma
@@ -20,14 +22,16 @@ def last(keys, t): return [k for k in keys if k[0] <= t + 1e-3][-1]
 def lut(g): x = np.arange(256) / 255; q = max(0, g - 1.4) * .1; return (np.clip((x ** (1 / g) - q) / (1 - q), 0, 1) * 255).round().astype(np.uint8)
 def hook():
     import hookimg as h; h.FONT = "/usr/share/fonts/truetype/vazirmatn/Vazirmatn-Black.ttf"
-    h.render(C["hook"], f"{name}_hook.png", max_w=1000, size=C.get("size", 62), pad_x=32, pad_y=6, radius=26, single=True, bg=(255, 214, 10, 255) if C.get("color", "yellow") == "yellow" else (255, 255, 255, 255), gap=-14)
+    h.render(C["hook"], f"{name}_hook.png", max_w=1000, size=C.get("size", 62), pad_x=32, pad_y=6, radius=26, single=True, fg=(255, 255, 255, 255) if C.get("color") == "black" else (0, 0, 0, 255), bg={"white": (255, 255, 255, 255), "black": (0, 0, 0, 255)}.get(C.get("color"), (255, 214, 10, 255)), gap=-14)
 def track():
     """face centre for every output frame (cambo), smoothed inside each camera shot"""
     det = cv2.CascadeClassifier(cv2.data.haarcascades + "haarcascade_frontalface_default.xml"); T = np.array([src_t(i) for i in range(N)]); out = np.zeros((N, 2)); ids = [C["cam"].index(last(C["cam"], t)) for t in T]
     s = 0; brk = set(np.cumsum(NF).tolist())
     for i in range(1, N + 1):
         if i == N or ids[i] != ids[s] or i in brk:
-            _, x, y, w, h, ch = C["cam"][ids[s]]; p = hl.Pipe(SRC[C["src"]], 0, T[s], crop=(x, y, w, h)); K = []; P = []
+            _, x, y, w, h, ch, *ui = C["cam"][ids[s]]
+            if ui: out[s:i] = (x + w / 2, y + h / 2); s = i; continue
+            p = hl.Pipe(SRC[C["src"]], 0, T[s], crop=(x, y, w, h)); K = []; P = []
             for j in range(s, i, 8):
                 g = cv2.cvtColor(p.get(T[j]), cv2.COLOR_BGR2GRAY); z = 360 / h; g = cv2.equalizeHist(cv2.resize(g, None, fx=z, fy=z)); f = det.detectMultiScale(g, 1.1, 5, minSize=(int(ch * z * .25),) * 2)
                 if len(f): q = max(f, key=lambda v: v[2]); K.append(j); P.append(((q[0] + q[2] / 2) / z + x, (q[1] + q[3] / 2) / z + y))
@@ -50,7 +54,7 @@ def part(a):
             n = int(round((t - .001) * 60)); q = next((p for p in (f"{C['sr']}/om_{n + d:06d}.jpg" for d in (0, 1, -1)) if os.path.exists(p)), None); assert q, (t, n)
             z = cv2.imread(q); h, w = z.shape[:2]; x, y, ww = C.get("camcrop", [0, 0, w]); c = z[y:y + ww * HF // W, x:x + ww]; top = hl.sharpen(cv2.resize(c, (W, HF), interpolation=cv2.INTER_AREA if c.shape[1] > W else cv2.INTER_CUBIC), .2)
         else:
-            _, x, y, w, h, ch = last(C["cam"], t); cx, cy = tr[i]; s = HF / ch; top = hl.warp(im, cx, cy + ch * C.get("drop", .06), ch, W, HF, lim=(x, y, x + w, y + h)); top = hl.sharpen(top, .35 if s < 2 else .7, 1.2 if s < 2 else 2.2)
+            _, x, y, w, h, ch, *ui = last(C["cam"], t); cx, cy = tr[i]; s = HF / ch; top = hl.warp(im, cx, cy + (0 if ui else ch * C.get("drop", .06)), ch, W, HF, lim=(x, y, x + w, y + h)); top = hl.sharpen(top, .35 if s < 2 else .7, 1.2 if s < 2 else 2.2)
             if s > 2: top = cv2.bilateralFilter(top, 5, 12, 5)
         if C.get("game"):
             cx, cy, ch = hl.kf(C["game"], t); y0, y1 = (130, 985) if t < C.get("lbox", 0) else (0, 1080); g = hl.warp(im, cx, cy, ch, W, HF, lim=(366, y0, 1920, y1)); g = hl.nored(g, C.get("nored", .5)); g = hl.sharpen(cv2.LUT(cv2.fastNlMeansDenoisingColored(g, None, 2, 2, 3, 7) if C.get("dn") else g, lut(C.get("gg", 1.4))), .35); g = hl.nored(g, C.get("nored", .5))
@@ -65,7 +69,7 @@ def part(a):
                 if sk != tuple(b): sub and sub.close(); sub = hl.Pipe(SRC[f], 0, q); sk = tuple(b)
                 g = sub.get(q)
             ww = w0 + (w1 - w0) * u; hh2 = ww * HF / W; xx, yy = x0 + (x1 - x0) * u, y0 + (y1 - y0) * u; g = hl.warp(g, xx + ww / 2, yy + hh2 / 2, hh2, W, HF); g = hl.sharpen(cv2.LUT(g, lut(gm)), .35)
-        fr[:HF], fr[HF:] = top, g; r = fr[hy:hy + hh, hx:hx + hw]; fr[hy:hy + hh, hx:hx + hw] = (r * (1 - al) + hk[..., :3] * al).round().astype(np.uint8); e.stdin.write(fr.tobytes())
+        fr[:HF], fr[HF:] = (g, top) if C.get("flip") else (top, g); r = fr[hy:hy + hh, hx:hx + hw]; fr[hy:hy + hh, hx:hx + hw] = (r * (1 - al) + hk[..., :3] * al).round().astype(np.uint8); e.stdin.write(fr.tobytes())
     e.stdin.close(); assert e.wait() == 0; main.close(); sub and sub.close()
 if __name__ == "__main__":
     if what in ("v", "all"):
